@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.local
+.venv/
+node_modules/
+.next/
+out/
+.DS_Store
+*.log
+# Large local-only data can be kept outside Git if needed
+# data/raw/*.csv

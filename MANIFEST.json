@@ -1,0 +1,474 @@
+[
+  {
+    "path": ".gitignore",
+    "size_bytes": 179
+  },
+  {
+    "path": "CITATION.cff",
+    "size_bytes": 1061
+  },
+  {
+    "path": "CODE_AVAILABILITY.md",
+    "size_bytes": 759
+  },
+  {
+    "path": "DATA_AVAILABILITY.md",
+    "size_bytes": 1193
+  },
+  {
+    "path": "LICENSE",
+    "size_bytes": 1225
+  },
+  {
+    "path": "MANIFEST.json",
+    "size_bytes": 11520
+  },
+  {
+    "path": "README.md",
+    "size_bytes": 3809
+  },
+  {
+    "path": "REPRODUCIBILITY.md",
+    "size_bytes": 1467
+  },
+  {
+    "path": "config/config_template.yaml",
+    "size_bytes": 380
+  },
+  {
+    "path": "data/processed/cleaned_smoothed_signal_data.csv",
+    "size_bytes": 1430974
+  },
+  {
+    "path": "data/processed/window_features_10min_all.csv",
+    "size_bytes": 1490234
+  },
+  {
+    "path": "data/processed/window_features_10min_nonoverlap_clean.csv",
+    "size_bytes": 1480499
+  },
+  {
+    "path": "data/processed/window_features_15min_all.csv",
+    "size_bytes": 992680
+  },
+  {
+    "path": "data/processed/window_features_15min_nonoverlap_clean.csv",
+    "size_bytes": 986202
+  },
+  {
+    "path": "data/processed/window_features_30min_all.csv",
+    "size_bytes": 496141
+  },
+  {
+    "path": "data/processed/window_features_30min_nonoverlap_clean.csv",
+    "size_bytes": 486424
+  },
+  {
+    "path": "data/processed/window_features_5min_all.csv",
+    "size_bytes": 2980341
+  },
+  {
+    "path": "data/processed/window_features_5min_nonoverlap_clean.csv",
+    "size_bytes": 2973869
+  },
+  {
+    "path": "data/processed/window_features_60min_all.csv",
+    "size_bytes": 247458
+  },
+  {
+    "path": "data/processed/window_features_60min_nonoverlap_clean.csv",
+    "size_bytes": 237750
+  },
+  {
+    "path": "data/raw/README.md",
+    "size_bytes": 774
+  },
+  {
+    "path": "docs/data_dictionary.md",
+    "size_bytes": 665
+  },
+  {
+    "path": "docs/figure_inventory.md",
+    "size_bytes": 1103
+  },
+  {
+    "path": "docs/github_upload_guide.md",
+    "size_bytes": 669
+  },
+  {
+    "path": "docs/model_card.md",
+    "size_bytes": 1910
+  },
+  {
+    "path": "docs/sanitization_notes.md",
+    "size_bytes": 139
+  },
+  {
+    "path": "docs/table_inventory.md",
+    "size_bytes": 3067
+  },
+  {
+    "path": "environment.yml",
+    "size_bytes": 361
+  },
+  {
+    "path": "manuscript/manuscript_draft_ieee_style.docx",
+    "size_bytes": 1853916
+  },
+  {
+    "path": "notebooks/01_freshtrack_e_nose_modeling_pipeline.ipynb",
+    "size_bytes": 63291
+  },
+  {
+    "path": "notebooks/README.md",
+    "size_bytes": 366
+  },
+  {
+    "path": "outputs/figures/figure_01_dashboard_class_distribution.png",
+    "size_bytes": 75247
+  },
+  {
+    "path": "outputs/figures/figure_02_raw_sensor_timeseries.png",
+    "size_bytes": 573438
+  },
+  {
+    "path": "outputs/figures/figure_03_environment_timeseries.png",
+    "size_bytes": 214660
+  },
+  {
+    "path": "outputs/figures/figure_04_spearman_correlation_heatmap.png",
+    "size_bytes": 158152
+  },
+  {
+    "path": "outputs/figures/figure_05_smoothed_sensor_timeseries.png",
+    "size_bytes": 610191
+  },
+  {
+    "path": "outputs/figures/figure_06_clean_windows_by_window_size.png",
+    "size_bytes": 85394
+  },
+  {
+    "path": "outputs/figures/figure_07_primary_model_comparison_macro_f1.png",
+    "size_bytes": 406309
+  },
+  {
+    "path": "outputs/figures/figure_08_protocol_sensitivity_macro_f1.png",
+    "size_bytes": 71858
+  },
+  {
+    "path": "outputs/figures/figure_09_best_model_confusion_matrix.png",
+    "size_bytes": 127675
+  },
+  {
+    "path": "outputs/figures/figure_10_best_model_roc_curves.png",
+    "size_bytes": 149851
+  },
+  {
+    "path": "outputs/figures/figure_11_top_feature_importance.png",
+    "size_bytes": 296760
+  },
+  {
+    "path": "outputs/figures/figure_12_shap_summary_plot.png",
+    "size_bytes": 383867
+  },
+  {
+    "path": "outputs/models/best_model_bundle.joblib",
+    "size_bytes": 1247481
+  },
+  {
+    "path": "outputs/models/best_model_pipeline.joblib",
+    "size_bytes": 1241126
+  },
+  {
+    "path": "outputs/models/class_names.json",
+    "size_bytes": 55
+  },
+  {
+    "path": "outputs/models/feature_columns.json",
+    "size_bytes": 3864
+  },
+  {
+    "path": "outputs/models/imputer.joblib",
+    "size_bytes": 5431
+  },
+  {
+    "path": "outputs/models/label_encoder.joblib",
+    "size_bytes": 514
+  },
+  {
+    "path": "outputs/models/label_mapping_original_to_dashboard.json",
+    "size_bytes": 101
+  },
+  {
+    "path": "outputs/models/model_metrics.json",
+    "size_bytes": 182047
+  },
+  {
+    "path": "outputs/models/sample_sensor_stream_raw.csv",
+    "size_bytes": 22695
+  },
+  {
+    "path": "outputs/models/sample_window_features_for_api.csv",
+    "size_bytes": 325520
+  },
+  {
+    "path": "outputs/models/scaler.joblib",
+    "size_bytes": 4647
+  },
+  {
+    "path": "outputs/paper_ready_summary.json",
+    "size_bytes": 1780
+  },
+  {
+    "path": "outputs/tables/table_01_column_dictionary.csv",
+    "size_bytes": 236
+  },
+  {
+    "path": "outputs/tables/table_01_column_dictionary.xlsx",
+    "size_bytes": 5188
+  },
+  {
+    "path": "outputs/tables/table_02_missing_values.csv",
+    "size_bytes": 228
+  },
+  {
+    "path": "outputs/tables/table_02_missing_values.xlsx",
+    "size_bytes": 5236
+  },
+  {
+    "path": "outputs/tables/table_03_dashboard_class_distribution.csv",
+    "size_bytes": 156
+  },
+  {
+    "path": "outputs/tables/table_03_dashboard_class_distribution.xlsx",
+    "size_bytes": 5111
+  },
+  {
+    "path": "outputs/tables/table_04_original_class_distribution.csv",
+    "size_bytes": 155
+  },
+  {
+    "path": "outputs/tables/table_04_original_class_distribution.xlsx",
+    "size_bytes": 5109
+  },
+  {
+    "path": "outputs/tables/table_05_sensor_environment_descriptive_statistics.csv",
+    "size_bytes": 953
+  },
+  {
+    "path": "outputs/tables/table_05_sensor_environment_descriptive_statistics.xlsx",
+    "size_bytes": 5877
+  },
+  {
+    "path": "outputs/tables/table_06_spearman_correlation_matrix.csv",
+    "size_bytes": 2786
+  },
+  {
+    "path": "outputs/tables/table_06_spearman_correlation_matrix.xlsx",
+    "size_bytes": 6469
+  },
+  {
+    "path": "outputs/tables/table_07_window_extraction_summary.csv",
+    "size_bytes": 242
+  },
+  {
+    "path": "outputs/tables/table_07_window_extraction_summary.xlsx",
+    "size_bytes": 5236
+  },
+  {
+    "path": "outputs/tables/table_08_primary_split_class_distribution.csv",
+    "size_bytes": 1140
+  },
+  {
+    "path": "outputs/tables/table_08_primary_split_class_distribution.xlsx",
+    "size_bytes": 6101
+  },
+  {
+    "path": "outputs/tables/table_09_all_model_benchmark_results.csv",
+    "size_bytes": 47942
+  },
+  {
+    "path": "outputs/tables/table_09_all_model_benchmark_results.xlsx",
+    "size_bytes": 28168
+  },
+  {
+    "path": "outputs/tables/table_10_training_errors_and_gpu_fallbacks.csv",
+    "size_bytes": 1433
+  },
+  {
+    "path": "outputs/tables/table_10_training_errors_and_gpu_fallbacks.xlsx",
+    "size_bytes": 5463
+  },
+  {
+    "path": "outputs/tables/table_11_primary_protocol_ranked_results.csv",
+    "size_bytes": 22601
+  },
+  {
+    "path": "outputs/tables/table_11_primary_protocol_ranked_results.xlsx",
+    "size_bytes": 16032
+  },
+  {
+    "path": "outputs/tables/table_12_best_model_classification_report.csv",
+    "size_bytes": 428
+  },
+  {
+    "path": "outputs/tables/table_12_best_model_classification_report.xlsx",
+    "size_bytes": 5241
+  },
+  {
+    "path": "outputs/tables/table_13_best_model_confusion_matrix.csv",
+    "size_bytes": 106
+  },
+  {
+    "path": "outputs/tables/table_13_best_model_confusion_matrix.xlsx",
+    "size_bytes": 5070
+  },
+  {
+    "path": "outputs/tables/table_14_best_model_roc_auc_by_class.csv",
+    "size_bytes": 110
+  },
+  {
+    "path": "outputs/tables/table_14_best_model_roc_auc_by_class.xlsx",
+    "size_bytes": 5052
+  },
+  {
+    "path": "outputs/tables/table_15_best_model_split_distribution.csv",
+    "size_bytes": 206
+  },
+  {
+    "path": "outputs/tables/table_15_best_model_split_distribution.xlsx",
+    "size_bytes": 5181
+  },
+  {
+    "path": "outputs/tables/table_16_permutation_importance.csv",
+    "size_bytes": 9048
+  },
+  {
+    "path": "outputs/tables/table_16_permutation_importance.xlsx",
+    "size_bytes": 8624
+  },
+  {
+    "path": "outputs/tables/table_17_native_feature_importance.csv",
+    "size_bytes": 8062
+  },
+  {
+    "path": "outputs/tables/table_17_native_feature_importance.xlsx",
+    "size_bytes": 7920
+  },
+  {
+    "path": "outputs/tables/table_18_shap_mean_absolute_importance.csv",
+    "size_bytes": 6661
+  },
+  {
+    "path": "outputs/tables/table_18_shap_mean_absolute_importance.xlsx",
+    "size_bytes": 9007
+  },
+  {
+    "path": "outputs/tables/table_19_sensor_level_importance_ranking.csv",
+    "size_bytes": 335
+  },
+  {
+    "path": "outputs/tables/table_19_sensor_level_importance_ranking.xlsx",
+    "size_bytes": 5258
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_10_class_time_blocked.csv",
+    "size_bytes": 177
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_10_class_time_blocked.xlsx",
+    "size_bytes": 5073
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_10_random_stratified.csv",
+    "size_bytes": 175
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_10_random_stratified.xlsx",
+    "size_bytes": 5075
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_10_strict_chronological.csv",
+    "size_bytes": 177
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_10_strict_chronological.xlsx",
+    "size_bytes": 5073
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_15_class_time_blocked.csv",
+    "size_bytes": 117
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_15_class_time_blocked.xlsx",
+    "size_bytes": 5024
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_15_random_stratified.csv",
+    "size_bytes": 117
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_15_random_stratified.xlsx",
+    "size_bytes": 5023
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_15_strict_chronological.csv",
+    "size_bytes": 117
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_15_strict_chronological.xlsx",
+    "size_bytes": 5025
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_5_class_time_blocked.csv",
+    "size_bytes": 113
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_5_class_time_blocked.xlsx",
+    "size_bytes": 5026
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_5_random_stratified.csv",
+    "size_bytes": 113
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_5_random_stratified.xlsx",
+    "size_bytes": 5026
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_5_strict_chronological.csv",
+    "size_bytes": 113
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_5_strict_chronological.xlsx",
+    "size_bytes": 5026
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_60_class_time_blocked.csv",
+    "size_bytes": 111
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_60_class_time_blocked.xlsx",
+    "size_bytes": 5023
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_60_strict_chronological.csv",
+    "size_bytes": 111
+  },
+  {
+    "path": "outputs/tables/table_missing_values_window_60_strict_chronological.xlsx",
+    "size_bytes": 5023
+  },
+  {
+    "path": "requirements.txt",
+    "size_bytes": 241
+  },
+  {
+    "path": "scripts/check_repository_structure.py",
+    "size_bytes": 533
+  },
+  {
+    "path": "scripts/freshtrack_pipeline_exported.py",
+    "size_bytes": 51093
+  }
+]

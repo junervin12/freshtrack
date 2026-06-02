@@ -1,0 +1,13 @@
+split,label,count
+train,Acceptable,9
+train,Fresh,13
+train,Spoiled,179
+train,Warning,7
+val,Acceptable,2
+val,Fresh,2
+val,Spoiled,38
+val,Warning,1
+test,Acceptable,3
+test,Fresh,4
+test,Spoiled,40
+test,Warning,3

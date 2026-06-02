@@ -1,0 +1,5 @@
+feature,nan_count_train,nan_count_val,nan_count_test
+Humidity_smooth_skew,10,0,0
+Humidity_smooth_kurtosis,10,0,0
+Temperature_smooth_skew,2,0,0
+Temperature_smooth_kurtosis,2,0,0

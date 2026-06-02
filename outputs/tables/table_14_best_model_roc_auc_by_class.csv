@@ -1,0 +1,5 @@
+class,roc_auc
+Acceptable,0.9574468085106383
+Fresh,0.5543478260869565
+Spoiled,0.865
+Warning,0.9787234042553191

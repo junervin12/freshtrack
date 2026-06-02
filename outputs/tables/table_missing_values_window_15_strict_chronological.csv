@@ -1,0 +1,3 @@
+feature,nan_count_train,nan_count_val,nan_count_test
+Temperature_smooth_skew,0,1,1
+Temperature_smooth_kurtosis,0,1,1

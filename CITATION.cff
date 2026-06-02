@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "FreshTrack: Electronic-Nose Sensor Response Modeling for Food Quality Monitoring"
+message: "If you use this repository, please cite the associated manuscript and the original Mendeley Data dataset."
+type: software
+authors:
+  - family-names: Darusalam
+    given-names: Dindam
+  - family-names: Nazib
+    given-names: Murdiyan Edzwan
+  - family-names: Hidayat
+    given-names: Anjar
+  - family-names: Ardiansyah
+    given-names: ""
+  - family-names: Rambe
+    given-names: Syamsuwarni
+  - family-names: Junervin
+    given-names: ""
+repository-code: "https://github.com/junervin12/freshtrack"
+license: MIT
+version: "1.0.0"
+date-released: "2026-06-01"
+keywords:
+  - electronic nose
+  - food quality monitoring
+  - machine learning
+  - smart packaging
+  - explainable AI
+references:
+  - type: dataset
+    title: "Electronic nose dataset for beef quality monitoring under an uncontrolled environment"
+    authors:
+      - family-names: Wijaya
+        given-names: D. R.
+    doi: "10.17632/mwmhh766fc.2"
+    year: 2018

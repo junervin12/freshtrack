@@ -1,0 +1,19 @@
+window_size,protocol,model,error
+5,class_time_blocked,CatBoost CPU,unhashable type: 'numpy.ndarray'
+5,class_time_blocked,CatBoost GPU,unhashable type: 'numpy.ndarray'
+10,class_time_blocked,CatBoost CPU,unhashable type: 'numpy.ndarray'
+10,class_time_blocked,CatBoost GPU,unhashable type: 'numpy.ndarray'
+15,class_time_blocked,CatBoost CPU,unhashable type: 'numpy.ndarray'
+15,class_time_blocked,CatBoost GPU,unhashable type: 'numpy.ndarray'
+30,class_time_blocked,CatBoost CPU,unhashable type: 'numpy.ndarray'
+30,class_time_blocked,CatBoost GPU,unhashable type: 'numpy.ndarray'
+60,class_time_blocked,CatBoost CPU,unhashable type: 'numpy.ndarray'
+60,class_time_blocked,CatBoost GPU,unhashable type: 'numpy.ndarray'
+5,random_stratified,CatBoost CPU,unhashable type: 'numpy.ndarray'
+5,random_stratified,CatBoost GPU,unhashable type: 'numpy.ndarray'
+10,random_stratified,CatBoost CPU,unhashable type: 'numpy.ndarray'
+10,random_stratified,CatBoost GPU,unhashable type: 'numpy.ndarray'
+15,random_stratified,CatBoost CPU,unhashable type: 'numpy.ndarray'
+15,random_stratified,CatBoost GPU,unhashable type: 'numpy.ndarray'
+30,random_stratified,ALL,"The least populated class in y has only 1 member, which is too few. The minimum number of groups for any class cannot be less than 2."
+60,random_stratified,ALL,"The least populated class in y has only 1 member, which is too few. The minimum number of groups for any class cannot be less than 2."

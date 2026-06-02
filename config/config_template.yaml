@@ -1,0 +1,13 @@
+project_name: FreshTrack
+raw_data_path: data/raw/e-nose for beef quality monitoring dataset.csv
+processed_data_dir: data/processed
+outputs_dir: outputs
+primary_validation_protocol: class_time_blocked
+window_sizes_minutes: [5, 10, 15, 30, 60]
+primary_window_minutes: 15
+random_state: 42
+label_mapping:
+  excellent: Fresh
+  good: Acceptable
+  acceptable: Warning
+  spoiled: Spoiled

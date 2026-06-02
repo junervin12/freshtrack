@@ -1,0 +1,5 @@
+actual,Acceptable,Fresh,Spoiled,Warning
+Acceptable,2,0,0,1
+Fresh,2,2,0,0
+Spoiled,0,6,34,0
+Warning,0,0,1,2

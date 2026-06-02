@@ -1,0 +1,46 @@
+{
+  "title": "A Machine Learning Framework for Electronic Nose Sensor Response Modeling toward Real-Time Food Quality Monitoring and Smart Packaging Applications",
+  "primary_validation_protocol": "class_time_blocked",
+  "best_model": {
+    "window_size": 15,
+    "protocol": "class_time_blocked",
+    "model": "LightGBM GPU",
+    "n_train": 208,
+    "n_val": 43,
+    "n_test": 50,
+    "n_features": 168,
+    "classes": "Acceptable, Fresh, Spoiled, Warning",
+    "train_error_before_fallback": null,
+    "imputer_used": true,
+    "val_accuracy": 1.0,
+    "val_balanced_accuracy": 1.0,
+    "val_macro_precision": 1.0,
+    "val_macro_recall": 1.0,
+    "val_macro_f1": 1.0,
+    "val_weighted_f1": 1.0,
+    "val_mcc": 1.0,
+    "val_cohen_kappa": 1.0,
+    "val_roc_auc_ovr_macro": 1.0,
+    "test_accuracy": 0.8,
+    "test_balanced_accuracy": 0.6708333333333333,
+    "test_macro_precision": 0.5970238095238095,
+    "test_macro_recall": 0.6708333333333333,
+    "test_macro_f1": 0.6195238095238095,
+    "test_weighted_f1": 0.8262857142857143,
+    "test_mcc": 0.5397417785631677,
+    "test_cohen_kappa": 0.5224450811843362,
+    "test_roc_auc_ovr_macro": 0.8388795097132286
+  },
+  "critical_note": "Do not report random stratified split as the main result. Use the class-wise temporal blocked split for a more defensible Q1-style evaluation.",
+  "output_directories": {
+    "figures": "/content/drive/MyDrive/project_e_nose_food_quality_q1_revised/reports/figures",
+    "tables": "/content/drive/MyDrive/project_e_nose_food_quality_q1_revised/reports/tables",
+    "models": "/content/drive/MyDrive/project_e_nose_food_quality_q1_revised/models"
+  },
+  "quality_label_mapping": {
+    "excellent": "Fresh",
+    "good": "Acceptable",
+    "acceptable": "Warning",
+    "spoiled": "Spoiled"
+  }
+}
